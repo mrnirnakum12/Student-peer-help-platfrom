@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:fitsSystemWindows="true">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@+id/bottomNav"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Red Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/colorPrimary"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <ImageView
+                    android:id="@+id/ivBack"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@android:drawable/ic_menu_revert"
+                    android:background="@drawable/bg_icon_circle_red"
+                    android:padding="8dp"
+                    app:tint="#FFFFFF"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="Experiences"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+
+            <!-- Posts Container -->
+            <LinearLayout
+                android:id="@+id/llPosts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddExperience"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:backgroundTint="@color/colorPrimary"
+        app:tint="@android:color/white"
+        android:src="@android:drawable/ic_input_add"
+        app:layout_constraintBottom_toTopOf="@+id/bottomNav"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Bottom Navigation Bar -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_bottom_nav"
+        android:elevation="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView android:id="@+id/ivHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="18dp" android:src="@android:drawable/ic_menu_view" app:tint="@color/colorTextHint"/>
+        <ImageView android:id="@+id/ivNotes" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="18dp" android:src="@android:drawable/ic_menu_edit" app:tint="@color/colorTextHint"/>
+        <ImageView android:id="@+id/ivCalendar" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="18dp" android:src="@android:drawable/ic_menu_month" app:tint="@color/colorTextHint"/>
+        <ImageView android:id="@+id/ivExperiences" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="18dp" android:src="@android:drawable/ic_menu_gallery" app:tint="@color/colorPrimary"/>
+        <ImageView android:id="@+id/ivProfile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="18dp" android:src="@android:drawable/ic_menu_myplaces" app:tint="@color/colorTextHint"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

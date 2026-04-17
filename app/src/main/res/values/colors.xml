@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="colorPrimary">#E53935</color>
+    <color name="colorPrimaryDark">#B71C1C</color>
+    <color name="colorPrimaryLight">#FFCDD2</color>
+
+    <!-- Secondary -->
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorLightGrey">#F5F5F5</color>
+    <color name="colorGrey">#E0E0E0</color>
+
+    <!-- Accent -->
+    <color name="colorAccent">#00ACC1</color>
+    <color name="colorAccentLight">#E0F7FA</color>
+
+    <!-- Text -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextHint">#BDBDBD</color>
+
+    <!-- Card / Surface -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorBackground">#F5F5F5</color>
+
+    <!-- Status / Utility -->
+    <color name="colorSuccess">#43A047</color>
+    <color name="colorError">#E53935</color>
+    <color name="colorWarning">#FB8C00</color>
+
+    <!-- Legacy support -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
